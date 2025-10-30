@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solusi cerdas dalam promosi bisnis anda. Brosur digital bisnis maksimal">
+    <link rel="shortcut icon" href="../../public/logo_tab.png" type="image/x-icon">
+    <link rel="stylesheet" href="../../dist/output.css">
+    <title>Login | Pusat Promosi UMKM</title>
+</head>
+
+<style>
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    input:-webkit-autofill:active {
+        -webkit-box-shadow: 0 0 0 1000px #000 inset !important;
+        -webkit-text-fill-color: white !important;
+        border: 2px solid white !important;
+        transition: background-color 5000s ease-in-out 0s;
+    }
+</style>
+
+<body>
+    <div class="min-h-screen overflow-hidden flex items-center justify-center p-5 lg:p-10" style="background: var(--warna_login);">
+        <section class="bg-black text-white h-full p-5 w-full rounded-xl md:w-[500px] shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
+            <form action="" method="post"></form>
+            <h1 class="font-semibold text-3xl mb-3 text-center">Masuk</h1>
+
+            <!-- Nama Bisnis -->
+            <label for="nama_bisnis" class="text-lg font-semibold bg-black">Nama Usaha</label>
+            <input type="text" id="nama_usaha" name="nama_usaha" required placeholder="Nama Usaha" class="border-2 rounded-lg px-2 py-1 w-full bg-black text-white"> <br> <br>
+
+            <!-- email -->
+            <label for="email" class="text-lg font-semibold bg-black">Email</label> <br>
+            <input type="email" id="email" required placeholder="Masukkan Email" class="border-2 rounded-lg px-2 py-1 w-full bg-black text-white"> <br> <br>
+
+            <!-- password -->
+            <label for="kata_sandi" class="text-lg font-semibold bg-black">Kata Sandi</label> <br>
+            <input type="password" id="kata_sandi" name="kata_sandi" required placeholder="Masukkan Kata Sandi" class="border-2 rounded-lg px-2 py-1 w-full bg-black text-white"> <br> <br>
+
+            <button type="submit" class="py-2 w-full rounded-xl shadow-[0_2px_10px_rgba(0,0,0,0.5)" style="background: var(--warna_login);">
+                Masuk
+            </button>
+
+            <section class="flex">
+                <a href="../Buat Akun/">
+                    <h1 class=" mt-2 w-56 text-left text-blue-500 underline">Belum Memiliki Akun?</h1>
+                </a>
+                <a href="" onclick="alert('Fitur Belum Tersedia')">
+                    <h1 class=" mt-2 w-56 text-right text-blue-500 underline">Lupa Password?</h1>
+                </a>
+            </section>
+        </section>
+    </div>
+
+    <script src="../js/nav_hp.js"></script>
+</body>
+</html>

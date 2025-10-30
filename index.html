@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Permudah promosi bisnis Anda dengan brosur digital dan jasa pembuatan website dari InfoMitra. Platform terjangkau untuk UMKM agar lebih dikenal secara online.">
+    <link rel="shortcut icon" href="./public/logo_tab.png" type="image/x-icon">
+    <link rel="stylesheet" href="./dist/output.css">
+    <title>InfoMitra | Pusat Promosi UMKM</title>
+</head>
+<body>
+    <!-- header -->
+    <header>
+        <!-- logo -->
+        <section>
+            <img src="./public/logo_usaha.svg" alt="Logo Bisnis" onclick="location.reload()" class="h-[35px] lg:h-[7vh] cursor-pointer ml-0 lg:ml-5">
+        </section>
+        <!-- logo -->
+
+        <div class="flex flex-row space-x-4 lg:space-x-9">
+            <!-- nav bar pc -->
+            <section id="navbar_pc" class="text-2xl none hidden lg:flex">
+                <ul class="flex flex-row justify-center space-x-10">
+                    <li class="font-bold text-black hover:text-gray-600 hover:underline">
+                        <a href="./src/Beranda/">Beranda</a>
+                    </li>
+                    <li class="font-bold text-black hover:text-gray-600 hover:underline">
+                        <a href="./">Galeri Iklan</a>
+                    </li>
+                    <li class="font-bold text-black hover:text-gray-600 hover:underline">
+                        <a href="./src/Paket dan Harga Iklan/">Paket Iklan</a>
+                    </li>
+                    <li class="font-bold text-black hover:text-gray-600 hover:underline">
+                        <a href="./src/Cara Kerja/">Cara Kerja</a>
+                    </li>
+                </ul>
+            </section>
+            <!-- nav bar pc -->
+            
+            <!-- nav bar hp -->
+            <section class="lg:hidden">
+                <p id="klik_details" class="text-3xl font-bold px-2 overflow-hidden"> ☰ </p>
+            </section>
+
+            <div id="details" class="bg-amber-400 fixed w-[200px] h-96 top-[52px] right-0 m-0 lg:hidden">
+                <ul class="flex flex-col justify-center items-start space-x-10 px-2 w-full mb-auto mt-5">
+                    <li class="font-bold text-black hover:text-gray-600 w-full my-1 py-1 px-2 hover:underline">
+                        <a href="./src/Beranda/">Beranda</a>
+                    </li>
+                    <li class="font-bold text-black hover:text-gray-600 w-full my-1 py-1 px-2 hover:underline">
+                        <a href="./">Galeri Iklan</a>
+                    </li>
+                    <li class="font-bold text-black hover:text-gray-600 w-full my-1 py-1 px-2 hover:underline">
+                        <a href="./src/Paket dan Harga Iklan/">Paket Iklan</a>
+                    </li>
+                    <li class="font-bold text-black hover:text-gray-600 w-full my-1 py-1 px-2 hover:underline">
+                        <a href="./src/Cara Kerja/">Cara Kerja</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- nav bar hp -->
+
+            <!-- user profil -->
+            <div id="detail_profil_user" class="bg-amber-400 fixed w-[300px] flex-col items-center lg:w-2/5 h-72 top-[55px] lg:top-18 right-0 mr-2 shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-left rounded-lg p-3">
+                <h1 class="mb-5 font-semibold">Login Sebagai Tamu</h1>
+                <section class="bg-amber-100 rounded-full size-20 object-contain overflow-hidden flex justify-center items-center p-1 border-2">
+                    <img src="./public/anonimus.svg" alt="Gambar Pengguna">
+                </section>
+                <h1 class="mt-2 font-semibold text-2xl">Hallo, Selamat Datang</h1>
+                <section class="text-center py-0 mt-2 text-xl flex">
+                    <a href="./src/Buat Akun/">
+                        <div class="px-10 py-1 rounded-l-full ml-0 bg-gray-100 border-2 hover:bg-gray-300 flex items-center">
+                            <img src="./public/sign up.png" alt="Sign Up" class="h-7 mr-2"> Daftar
+                        </div>
+                    </a>
+                    <a href="./src/Login/">
+                        <div class="px-10 py-1 rounded-r-full ml-0 bg-gray-100 border-l-0 border-2 hover:bg-gray-300 flex items-center">
+                            <img src="./public/log in.png" alt="Sign In" class="h-5 mr-2"> Masuk
+                        </div>
+                    </a>
+                </section>
+            </div>
+            <!-- user profil -->
+
+            <!-- profil user -->
+            <section id="profil_user" class="bg-amber-100 rounded-full mr-5 md:mr-10 size-9 object-contain overflow-hidden flex justify-center items-center hover:cursor-pointer border-2">
+                <img src="./public/anonimus.svg" alt="Gambar Pengguna" class="h-11">
+            </section>
+            <!-- profil user -->
+        </div>
+    </header>
+    <!-- header -->
+
+    <!-- awal main -->
+    <main class="overflow-x-hidden">
+        <!-- Main kontent -->
+        <div class="main_brosur overflow-x-hidden" id="main_brosur">
+            <div class="wadah_brosur overflow-x-hidden min-h-[30vh] lg:min-h-[45vh]" id="wadah_brosur">
+            </div>
+             
+            <div class="klik" id="klik">
+                <img src="./public/sebelum.svg" alt="sebelum" id="sebelum">
+                <img src="./public/sesudah.svg" alt="sesudah" id="sesudah">
+            </div>
+        </div>
+        <!-- Akhir Main Kontent -->
+
+        <!-- Brosur kecil -->
+        <div class="daftar_brosur" id="daftar_brosur">
+            <div class="judul_daftar font-bold" id="judul_daftar">Daftar Brosur</div> 
+            <div class="semua_brosur" id="semua_brosur"></div>
+        </div>
+        <!-- Akhir Brosur kecil -->
+
+        <!-- Komentar Pengguna -->
+        <div class="komentar_brosur" id="komentar_brosur">
+            <div class="judul_daftar font-bold" id="judul_komentar">Testimoni</div> 
+
+            <div class="semua_komentar" id="semua_komentar"></div>
+        </div>
+        <!-- Akhir Komentar Pengguna -->
+    </main>
+    <!-- akhir main -->
+
+    <!-- footer -->
+    <footer>
+        <section class="py-3 lg:px-5 flex flex-row flex-wrap-reverse justify-between">
+            <!-- Patner -->
+            <div class="flex flex-row justify-between sm:justify-center space-x-1 items-center w-full lg:w-4/6 lg:pl-5 lg:justify-start sm:space-x-10">
+                <a href="https://www.usu.ac.id/id" target="_blank" rel="noopener noreferrer" title="Universitas Sumatera Utara">
+                    <img src="./public/logo_usu.svg" alt="" class="h-[7vh] mt-3 lg:mt-0 object-contain">
+                </a>
+                <a href="https://fasilkom-ti.usu.ac.id/id" target="_blank" rel="noopener noreferrer" title="Fakultas Ilmu Komputer dan Teknologi Informasi">
+                    <img src="./public/logo_fasilkom.svg" alt="" class="h-[7vh] mt-3 lg:mt-0 object-contain">
+                </a>
+            </div>
+            <!-- Patner -->
+
+            <!-- Logo bisnis -->
+            <div class="flex justify-center items-center w-full lg:w-2/6">
+                <img src="./public/logo_usaha.svg" alt="Logo Bisnis" title="InfoMitra" onclick="location.reload()" class="h-[5vh] lg:h-[7vh] cursor-pointer mx-auto">
+            </div>
+            <!-- Logo bisnis -->
+        </section>
+
+        <section class="pt-3 pb-10 w-full flex flex-row">
+            <!-- navigasi -->
+            <div class="py-2 md:py-5 w-1/2 md:w-3/5 flex flex-col md:flex-row text-xs md:text-lg flex-wrap">
+                <div class="flex flex-col pl-2 md:pl-10 md:w-1/2">
+                    <a href="./src/Syarat dan Ketentuan Layanan/" class="py-1 cursor-pointer hover:underline hover:text-gray-700">
+                        <b>Syarat dan Ketentuan Layanan</b>
+                    </a>
+                    <a href="./src/Kebijakan Privasi/" class="py-1 cursor-pointer hover:underline hover:text-gray-700">
+                        <b>Kebijakan Privasi</b>
+                    </a>
+                    <a href="./src/Tentang Kami/" class="py-1 cursor-pointer hover:underline hover:text-gray-700">
+                        <b>Tentang Kami</b>
+                    </a>
+                    <!-- <a href="./src/Artikel/" class="py-1 cursor-pointer hover:underline hover:text-gray-700">
+                        <b>Artikel</b>
+                    </a> -->
+                </div>
+                    
+                <div class="flex flex-col pl-2 md:pl-10 md:w-1/2">
+                    <!-- <a href="./src/Pasang Iklan Sekarang/" class="py-1 cursor-pointer hover:underline hover:text-gray-700">
+                        <b>Pasang Iklan Sekarang</b>
+                    </a> -->
+                    <a href="./src/Cara Kerja/" class="py-1 cursor-pointer hover:underline hover:text-gray-700">
+                        <b>Cara Kerja</b>
+                    </a>
+                    <a href="./src/Paket dan Harga Iklan/" class="py-1 cursor-pointer hover:underline hover:text-gray-700">
+                        <b>Paket & Harga Iklan</b>
+                    </a>
+                </div>
+            </div>
+            <!-- navigasi -->
+
+            <!-- informasi tambahan -->
+            <div class="py-2 md:py-5  w-1/2 lg:w-2/5 flex flex-col text-xs md:text-lg">
+                <!-- Alamat -->
+                <div class="py-1 flex flex-row ml-3 md:ml-1 hover:underline">
+                    <a href="https://maps.app.goo.gl/RrTCkrNwUQjvYUas6" target="_blank" rel="noopener noreferrer" title="Alamat InfoMitra">
+                        <b>Jalan Universitas No. 9 Universitas Sumatera Utara, Medan, Sumatera Utara </b>
+                    </a>
+                </div>
+
+                <!-- WhatsApp -->
+                <div class="py-1 flex flex-row ml-3 md:ml-1 hover:underline">
+                    <img src="./public/whatsapp.svg" alt="whatsapp" title="Whatsapp InfoMitra" class="w-[25px] mr-[1vw]">
+                    <a href="https://wa.me/6281264838533" target="_blank" rel="noopener noreferrer" title="WhatsApp InfoMitra">
+                        <b>+62-812-6483-8533</b>
+                    </a>
+                </div>
+                
+                <!-- Instagram -->
+                <div class="py-1 flex flex-row ml-3 md:ml-1 hover:underline">
+                    <img src="./public/instagram.svg" alt="Instagram" title="Instagram InfoMitra" class="w-[25px] mr-[1vw]">
+                    <a href="https://www.instagram.com/info_mitra_25?igsh=NXEyYzNldzI2dHh4" target="_blank" rel="noopener noreferrer" title="Instagram InfoMitra"> 
+                        <b>@infomitra25</b>
+                    </a>
+                </div>
+                
+                <!-- Email -->
+                <div class="py-1 flex flex-row ml-3 md:ml-1 hover:underline">
+                    <img src="./public/email.svg" alt="Email" title="Email InfoMitra" class="w-[25px] mr-[1vw]">
+                    <a href="mailto:infomitra25@gmail.com" target="_blank" rel="noopener noreferrer" title="Email InfoMitra"> 
+                        <b>infomitra25@gmail.com</b>
+                    </a>
+                </div>
+                
+                <!-- NIB -->
+                <div class="py-1 flex flex-row ml-3 md:ml-1 hover:underline">
+                    <b> InfoMitra NIB:1909250087476 </b>
+                </div>
+            </div>
+        </section>
+    </footer>
+    <!-- footer -->
+
+    <script src="./src/js/nav_hp.js"></script>
+    <script type="module" src="./src/js/gabung_file.js"></script>
+</body>
+</html>

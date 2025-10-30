@@ -1,0 +1,132 @@
+:root{
+    --warna_1 : #CBF1F5;
+    --warna_2 : #A6E3E9;
+    --warna_3 : rgb(113, 201, 206);
+    --warna_4 : rgb(64, 176, 191);
+
+
+    --warna_header : linear-gradient(to right, #fabf52, #D4AF37);
+    --warna_login : linear-gradient(to right, var(--warna_4), var(--warna_3));
+    --warna_main : linear-gradient(to bottom, var(--warna_4), var(--warna_3), var(--warna_2), var(--warna_1));
+    --warna_footer_t1 :  #D4AF37;
+    --warna_footer_t2 :  #ad8c1d;
+}
+
+*,
+html,
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+body{
+    background: var(--warna_main);
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    border-bottom: 2px solid #eee;
+}
+
+.kiri {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-foto {
+    width: 250px;
+    height: 250px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.foto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.kanan {
+    flex: 2;
+    padding: 20px;
+}
+
+.detail-brosur .judul {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.detail-brosur .tagline {
+    display: block;
+    font-size: 16px;
+    font-style: italic;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.detail-brosur .deskripsi-singkat {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.poin-utama {
+    margin: 0;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.contact {
+    background: #2c7dfa;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact:hover {
+    background: #1b5fc6;
+}
+
+.main {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.profil, .fitur, .harga, .kontak {
+    background: var(--warna_4);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.profil h2,
+.fitur h2,
+.harga h2,
+.kontak h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.profil ul,
+.fitur ul,
+.harga ul,
+.kontak ul {
+    padding-left: 20px;
+}

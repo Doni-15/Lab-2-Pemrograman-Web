@@ -1,0 +1,74 @@
+:root{
+    --warna_1 : #CBF1F5;
+    --warna_2 : #A6E3E9;
+    --warna_3 : rgb(113, 201, 206);
+    --warna_4 : rgb(64, 176, 191);
+
+
+    --warna_header : linear-gradient(to right, #fabf52, #D4AF37);
+    --warna_login : linear-gradient(to right, var(--warna_4), var(--warna_3));
+    --warna_main : linear-gradient(to bottom, var(--warna_4), var(--warna_3), var(--warna_2), var(--warna_1));
+    --warna_footer_t1 :  #D4AF37;
+    --warna_footer_t2 :  #ad8c1d;
+}
+
+header{
+    background: var(--warna_header);
+}
+
+main{
+    background: var(--warna_main);
+}
+
+#details {
+    display: none;
+}
+
+@media (max-width: 1022px) {
+    #details.show {
+        display: flex;
+    }
+}
+
+@media (min-width: 1023px) {
+    #details {
+        display: none !important;
+    }
+}
+
+#detail_profil_user{
+    display: none;
+}
+
+#wadah_brosur img{
+    border-radius: 20px;
+    width: 70vw;
+    min-width: 70vw;
+    flex-shrink: 0;
+}
+
+#wadah_brosur img:first-child{
+    margin-left: 15vw;
+}
+
+@media (max-width: 768px) {
+    #wadah_brosur img{
+        width: 100vw;
+        min-width: 99vw;
+        border-radius: 10px;
+    }
+
+    #wadah_brosur img:first-child{
+        margin-left: 0vw;
+    }
+}
+
+footer section:first-child{
+    background: var(--warna_footer_t1);
+    overflow: hidden;
+}
+
+footer section:last-child{
+    background: var(--warna_footer_t2);
+    overflow: hidden;
+}
