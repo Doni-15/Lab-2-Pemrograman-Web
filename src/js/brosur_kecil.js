@@ -2,7 +2,7 @@
 // 'https://ik.imagekit.io/sdm/Artikel%20Contoh/Contoh%20Brosur%20Iklan/05-Contoh-Brosur-Iklan.jpg'
 const KOMPONEN_DAFTAR_BROSUR = {
     gambar_brosur_kecil : [
-        'icon.jpg', 'icon.jpg'
+        'icon.jpg', 'icon.png'
     ],
     deskripsi : [
         'RYA CLASS', 'Kos Azka'

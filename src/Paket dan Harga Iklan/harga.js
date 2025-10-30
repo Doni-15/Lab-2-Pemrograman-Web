@@ -70,7 +70,7 @@ function setupPenghitungBulan(nilaiAwal) {
                 elemen.kurang.disabled = true;
                 elemen.kurang.style.cursor = 'not-allowed';
             }
-            // elemen.total_harga.style.display = 'none';
+            elemen.total_harga.style.display = 'none';
         } 
         else {
             if (elemen.tambah) {
