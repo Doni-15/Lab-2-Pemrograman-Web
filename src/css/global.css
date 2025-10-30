@@ -1,8 +1,8 @@
 :root{
     --warna_1 : #CBF1F5;
     --warna_2 : #A6E3E9;
-    --warna_3 : rgb(113, 201, 206);
-    --warna_4 : rgb(64, 176, 191);
+    --warna_3 : #71c9ce;
+    --warna_4 : #40b0bf;
 
 
     --warna_header : linear-gradient(to right, #fabf52, #D4AF37);

@@ -97,56 +97,42 @@
             Paket Dan Harga Iklan
         </h1>
 
-        <div class="flex flex-wrap mx-5 md:mx-10 justify-center space-y-10 lg:space-y-0 lg:space-x-10">
-            <section class="w-full md:w-[375px] p-2 md:p-5 shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-justify rounded-lg">
-                <h1 class="text-center font-bold md:text-xl text-lg">
-                    Paket VIP Bulanan
-                </h1>
-                <h1 class="text-center font-bold md:text-lg text-base mb-3">
-                    Rp 50.000 / tahun
-                </h1>
-                <ul id="akun_vip" class="text-base md:text-lg list-disc ml-5">
-                    <li>Iklan banner di homepage utama InfoMitra</li>
-                    <li>Iklan banner di media sosial InfoMitra</li>
-                    <li>Website lengkap dengan fitur tambahan (form kontak, galeri, dll)</li>
-                    <li>Akses ke halaman promosi mitra dengan desain dapat disesuaikan</li>
-                    <li>Manajemen konten dan update tak terbatas</li>
-                    <li>Prioritas dukungan pelanggan</li>
-                </ul>
+        <div class="flex flex-wrap mx-5 md:mx-10 justify-center space-x-5 lg:space-y-0 lg:space-x-10">
+            <section id="vip-member" class="w-[40vw] bg-[#71c9ce] hover:bg-[#40b0bf] lg:w-[375px] p-2 md:p-5 shadow-[0_2px_10px_rgba(0,0,0,0.5)] cursor-pointer text-justify rounded-lg">
+                <h1 class="text-center font-bold md:text-xl text-lg">Paket VIP Bulanan</h1>
+                <h1 class="text-center font-bold md:text-lg text-base mb-3">Rp 50.000 / bulan</h1>
+                <ul id="akun_vip" class="text-base md:text-lg list-disc ml-5"></ul>
             </section>
 
-            <section class="w-full md:w-[375px] p-2 md:p-5 shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-justify rounded-lg">
-                <h1 class="text-center font-bold md:text-xl text-lg">
-                    Paket Biasa Bulanan
-                </h1>
-                <h1 class="text-center font-bold md:text-lg text-base mb-3">
-                    Rp 30.000 / bulan
-                </h1>
-                <ul id="akun_biasa" class="text-base md:text-lg list-disc ml-5">
-                    <li>Brosur digital standar di platform InfoMitra</li>
-                    <li>Akses ke halaman promosi mitra dengan desain template</li>
-                    <li>Update konten brosur 1 kali per bulan</li>
-                    <li>Statistik pengunjung dasar</li>
-                </ul>
+            <section id="member-biasa" class="w-[40vw] bg-[#71c9ce] hover:bg-[#40b0bf] lg:w-[375px] p-2 md:p-5 shadow-[0_2px_10px_rgba(0,0,0,0.5)] cursor-pointer text-justify rounded-lg">
+                <h1 class="text-center font-bold md:text-xl text-lg"> Paket Biasa Bulanan</h1>
+                <h1 class="text-center font-bold md:text-lg text-base mb-3">Rp 30.000 / bulan</h1>
+                <ul id="akun_biasa" class="text-base md:text-lg list-disc ml-5"></ul>
             </section>
         </div>
 
         <div class="flex flex-wrap mx-5 md:mx-10 justify-center space-y-10 lg:space-y-0 lg:space-x-10 mt-10">
-            <section class="w-full md:w-[375px] p-2 md:p-5 shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-justify rounded-lg">
-                <h1 class="text-center font-bold md:text-xl text-lg">
-                    Paket VIP Bulanan
-                </h1>
-                <h1 class="text-center font-bold md:text-lg text-base mb-3">
-                    Rp 50.000 / tahun
-                </h1>
-                <ul id="akun_vip" class="text-base md:text-lg list-disc ml-5">
-                    <li>Iklan banner di homepage utama InfoMitra</li>
-                    <li>Iklan banner di media sosial InfoMitra</li>
-                    <li>Website lengkap dengan fitur tambahan (form kontak, galeri, dll)</li>
-                    <li>Akses ke halaman promosi mitra dengan desain dapat disesuaikan</li>
-                    <li>Manajemen konten dan update tak terbatas</li>
-                    <li>Prioritas dukungan pelanggan</li>
-                </ul>
+            <section class="w-full lg:w-[800px] p-2 md:p-5 shadow-[0_2px_10px_rgba(0,0,0,0.5)] text-justify rounded-lg">
+                <div>
+                    <h1 class="font-bold mb-3 md:text-xl text-lg">
+                        <span>Paket VIP</span>
+                        <span>Rp 50.000 / bulan</span>
+                    </h1>
+                    <section class="w-full md:w-[250px] flex text-2xl select-none text-center h-[40px]">
+                        <div id="kurang" class="w-1/3 border-2 hover:bg-amber-600 rounded-l-lg bg-amber-400">
+                            -
+                        </div>
+                        <div id="jumlah" class="w-1/3 border-y-2 bg-amber-400"></div>
+                        <div id="tambah" class="w-1/3 border-2 hover:bg-amber-600 rounded-r-lg bg-amber-400">
+                            +
+                        </div>
+                    </section>
+
+                    <div id="total_harga" class="bg-amber-400 flex items-center text-xl h-[40px] mt-3 px-3 rounded-lg border-2"> </div>
+                </div>
+
+                <h1 class="font-bold md:text-lg text-base mt-5">Keuntungan:</h1>
+                <ul id="benefit" class="text-base md:text-lg list-disc ml-5"></ul>
             </section>
         </div>
     </main>
@@ -248,5 +234,6 @@
     <!-- footer -->
 
     <script src="../js/nav_hp.js"></script>
+    <script src="./harga.js"></script>
 </body>
 </html>
